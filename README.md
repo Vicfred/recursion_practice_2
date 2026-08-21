@@ -81,4 +81,4 @@ g++ -std=c++23 -Wall -Wextra -Wpedantic -O0 -g m_n_queens.cpp -o m_n_queens
 
 ## License
 
-See `LICENSE.md`.
+See `LICENSE`.
