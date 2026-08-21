@@ -7,5 +7,5 @@
 # Repository files to track.
 !*.cpp
 !README.md
-!LICENSE.md
+!LICENSE
 !.gitignore
