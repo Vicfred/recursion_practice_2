@@ -1,0 +1,11 @@
+# Ignore everything by default.
+*
+
+# Keep directories traversable so source files can be re-included.
+!*/
+
+# Repository files to track.
+!*.cpp
+!README.md
+!LICENSE.md
+!.gitignore
